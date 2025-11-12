@@ -1,0 +1,57 @@
+* {
+    border: 0;
+    margin: 0;
+    outline: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 60px;
+    grid-template-areas: 
+    "header header"
+    "aside main"
+    "footer footer";
+}
+header {
+    grid-area: header;
+    background-color: blue;
+}
+
+aside {
+    grid-area: aside;
+    background-color: brown;
+}
+
+main {
+    grid-area: main;
+    background-color: chartreuse;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+main > section {
+    height: 200px;
+
+    background-color: crimson;
+}
+
+footer {
+    grid-area: footer;
+    background-color: chocolate;
+}
+
+
+/* exemplo {
+    display: grid;
+    grid-template-columns: ;
+    grid-template-rows: ;
+    grid-template-areas:
+    "1 2 3 4"
+    "5 6 7 4"
+    "8 9 10";
+} */
