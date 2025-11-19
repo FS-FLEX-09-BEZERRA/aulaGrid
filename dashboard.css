@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  display: grid;
+  gap: 20px;
+  /* divisão para grid de 12 colunas 12/1 12/2 12/3 12/4 */
+  grid-template-columns: repeat(12, 1fr);
+}
+
+div {
+  background-color: blueviolet;
+  height: 200px;
+}
+
+.child1 {
+  grid-column: span 2;
+  height: 230px;
+}
+
+.child2 {
+  grid-column: span 4;
+}
+
+.child3, .child4 {
+  grid-column: span 3;
+}
+
+.child5, .child6 {
+  grid-column: span 6;
+}
+
+.child7 {
+  grid-column: span 2;
+}
+
+.child8 {
+  grid-column: span 6;
+}
+
+.child9 {
+  grid-column: span 4;
+}
